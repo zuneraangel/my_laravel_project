@@ -1,0 +1,239 @@
+
+/* =====================================
+   MYSTORE - ADMIN PRODUCT MANAGEMENT
+===================================== */
+
+/* PAGE */
+body.bg-light {
+    background: #f6f7fb !important;
+    font-family: 'Poppins', sans-serif;
+    color: #191b2e;
+    padding: 35px 20px !important;
+}
+
+.container {
+    max-width: 1150px;
+}
+
+/* ALERTS */
+.alert {
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #e9f8f0;
+    color: #27845a;
+}
+
+.alert-danger {
+    background: #fff0f0;
+    color: #d34c4c;
+}
+
+/* MAIN CARDS */
+.card {
+    background: #ffffff;
+    border: 1px solid #eeeafc;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(35, 25, 80, 0.05) !important;
+    margin-bottom: 30px !important;
+}
+
+/* CARD HEADERS */
+.card-header {
+    padding: 18px 22px;
+    border: none;
+}
+
+.card-header.bg-primary,
+.card-header.bg-dark {
+    background: #7657e8 !important;
+    color: #ffffff !important;
+}
+
+.card-header h4 {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* CARD BODY */
+.card-body {
+    padding: 25px;
+}
+
+/* LABELS */
+.form-label {
+    color: #29283c;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+/* INPUTS */
+.form-control,
+.form-select {
+    border: 1px solid #e8e5f2;
+    border-radius: 9px;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #29283c;
+    background-color: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7657e8;
+    box-shadow: 0 0 0 3px rgba(118, 87, 232, 0.12);
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+.form-text {
+    color: #9291a3;
+    font-size: 12px;
+    margin-top: -8px;
+}
+
+/* VALIDATION ERRORS */
+.text-danger.small {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* SAVE PRODUCT BUTTON */
+.btn-success {
+    background: #7657e8 !important;
+    border: 1px solid #7657e8 !important;
+    color: #ffffff !important;
+    border-radius: 9px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.btn-success:hover {
+    background: #6242d2 !important;
+    border-color: #6242d2 !important;
+    transform: translateY(-1px);
+}
+
+/* INVENTORY TABLE */
+.table-responsive {
+    border-radius: 10px;
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #f4f1ff;
+    color: #6c55bd;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 16px 14px;
+    border-bottom: 1px solid #eae5fa;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    color: #444357;
+    font-size: 13px;
+    padding: 15px 14px;
+    border-bottom: 1px solid #eeeef3;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #ffffff;
+}
+
+.table-hover > tbody > tr:hover > * {
+    background-color: #faf9ff;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* PRODUCT IMAGE */
+.page-inline-style-2 {
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #eeeafc;
+}
+
+/* EDIT BUTTON */
+.btn-warning {
+    background: #f0edff !important;
+    border: none !important;
+    color: #7657e8 !important;
+    border-radius: 7px;
+    font-weight: 600;
+    padding: 7px 12px;
+}
+
+.btn-warning:hover {
+    background: #7657e8 !important;
+    color: #ffffff !important;
+}
+
+/* DELETE BUTTON */
+.btn-danger {
+    background: #fff0f0 !important;
+    border: none !important;
+    color: #dc5252 !important;
+    border-radius: 7px;
+    font-weight: 600;
+    padding: 7px 12px;
+}
+
+.btn-danger:hover {
+    background: #dc5252 !important;
+    color: #ffffff !important;
+}
+
+/* ACTION COLUMN */
+.page-inline-style-1 {
+    min-width: 170px;
+}
+
+/* EMPTY INVENTORY */
+.text-muted {
+    color: #9291a3 !important;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    body.bg-light {
+        padding: 15px 10px !important;
+    }
+
+    .card-body {
+        padding: 17px;
+    }
+
+    .card-header {
+        padding: 15px 17px;
+    }
+
+    .card-header h4 {
+        font-size: 17px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,18 @@
+CSS ORGANIZATION
+================
+
+Page-specific CSS has been extracted from Blade views.
+
+Editable source CSS files are in:
+  resources/css/pages/
+
+Runtime copies served by Laravel are in:
+  public/css/pages/
+
+Each Blade view links to its matching file using asset('css/pages/...').
+When editing a page CSS file, update the matching file in both folders so the
+source and browser-served copy remain identical.
+
+The existing resources/css/app.css and Vite/Tailwind configuration were left
+unchanged. External Bootstrap, Font Awesome, Google Fonts and Chart.js CDN
+links were also left unchanged.

@@ -1,0 +1,51 @@
+body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .login-card {
+            background: white;
+            width: 100%;
+            max-width: 420px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,.15);
+        }
+
+        .brand {
+            color: #6c5ce7;
+            font-weight: 700;
+            font-size: 28px;
+        }
+
+        .form-control {
+            padding: 13px;
+            border-radius: 10px;
+        }
+
+        .form-control:focus {
+            border-color: #6c5ce7;
+            box-shadow: 0 0 0 3px rgba(108,92,231,.15);
+        }
+
+        .login-btn {
+            background: #6c5ce7;
+            color: white;
+            padding: 13px;
+            border-radius: 10px;
+            font-weight: 600;
+            border: none;
+        }
+
+        .login-btn:hover {
+            background: #5544cc;
+            color: white;
+        }
+
+/* Extracted from inline style attributes */
+.page-inline-style-1 { color:#6c5ce7; }

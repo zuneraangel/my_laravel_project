@@ -1,0 +1,98 @@
+:root {
+            --brand: #6c5ce7;
+            --brand-dark: #5847d1;
+            --bg: #f6f7fb;
+        }
+
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: #333;
+        }
+
+        .main-container {
+            max-width: 1150px;
+            margin: 40px auto;
+        }
+
+        .page-title {
+            font-weight: 700;
+            color: #25243a;
+        }
+
+        .section-card {
+            background: white;
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(20,20,43,0.06);
+        }
+
+        .table th {
+            background: #f7f6ff;
+            color: #5146a5;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .table td, .table th {
+            padding: 14px;
+            vertical-align: middle;
+        }
+
+        .customer-name {
+            font-weight: 600;
+        }
+
+        .order-row {
+            background: #fafaff;
+        }
+
+        .order-number {
+            color: var(--brand-dark);
+            font-weight: 600;
+        }
+
+        .badge {
+            padding: 7px 10px;
+            border-radius: 7px;
+            font-weight: 500;
+        }
+
+        .status-pending {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .status-processing {
+            background: #cfe2ff;
+            color: #084298;
+        }
+
+        .status-shipped {
+            background: #e2d9f3;
+            color: #59359a;
+        }
+
+        .status-delivered,
+        .status-completed {
+            background: #d1e7dd;
+            color: #0f5132;
+        }
+
+        .status-cancelled {
+            background: #f8d7da;
+            color: #842029;
+        }
+
+        .back-link {
+            color: var(--brand-dark);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
