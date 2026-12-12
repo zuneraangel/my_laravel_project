@@ -89,3 +89,7 @@ _Add screenshots of your admin panel and product pages here._
 
 **zuneraangel**
 GitHub: [@zuneraangel](https://github.com/zuneraangel)
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
